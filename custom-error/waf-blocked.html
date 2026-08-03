@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>WAF Blocked</title>
+
+<style>
+body{
+    background:#111827;
+    color:white;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    margin-top:100px;
+}
+
+.box{
+    max-width:700px;
+    margin:auto;
+}
+
+.rule{
+    background:#1f2937;
+    padding:15px;
+    border-radius:8px;
+    margin-top:20px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+
+<h1>🛡 Request Blocked</h1>
+
+<p>
+Your request was blocked by ModSecurity WAF.
+</p>
+
+<div class="rule">
+
+<h3>Common Rule Categories</h3>
+
+<p>941xxx : XSS</p>
+<p>942xxx : SQL Injection</p>
+<p>930xxx : Local File Inclusion</p>
+<p>932xxx : Remote Code Execution</p>
+<p>949xxx : Anomaly Score Exceeded</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
