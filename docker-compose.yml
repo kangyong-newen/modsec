@@ -10,6 +10,8 @@ services:
       - "4443:8443"
 
     volumes:
+      - /etc/localtime:/etc/localtime:ro
+      - /etc/timezone:/etc/timezone:ro
       - /volume1/docker/modsec-certs/ykangdevsecops-fullchain.pem:/etc/nginx/conf/server.crt:ro
       - /volume1/docker/modsec-certs/ykangdevsecops-privkey.pem:/etc/nginx/conf/server.key:ro
       - ./proxy_backend.conf:/etc/nginx/templates/includes/proxy_backend.conf.template:ro
